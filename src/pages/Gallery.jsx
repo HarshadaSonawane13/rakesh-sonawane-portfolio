@@ -4,7 +4,7 @@ import './Gallery.css'
 
 const galleryImages = [
   {
-    src: '/img1.jpeg',
+    src: '/img1.jpg',
     alt: 'Students and faculty participating in an agricultural field activity',
   },
   {
@@ -16,15 +16,15 @@ const galleryImages = [
     alt: 'Dr. Rakesh Sonawane at the International Conference on Pomegranate 2026',
   },
   {
-    src: '/img4.jpeg',
+    src: '/4.jpg',
     alt: 'Visitors and faculty at the Onion and Grape Research Centre',
   },
   {
-    src: '/img5.jpeg',
+    src: '/5.jpg',
     alt: 'Agricultural exhibition presentation featuring a garlic crop sample',
   },
   {
-    src: '/img6.jpeg',
+    src: '/6.jpg',
     alt: 'Dr. Rakesh Sonawane with a colleague at an agricultural exhibition',
   },
   {

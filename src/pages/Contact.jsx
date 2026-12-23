@@ -32,8 +32,8 @@ const contactLinks = [
   },
   {
     title: 'YouTube Channel',
-    text: 'https://www.youtube.com/@Dr.Rakesh_Sonawane',
-    href: 'https://www.youtube.com/@Dr.Rakesh_Sonawane',
+    text: 'https://www.youtube.com/@KrushiDnyanganga',
+    href: 'https://www.youtube.com/@KrushiDnyanganga',
     Icon: CirclePlay,
     external: true,
   },

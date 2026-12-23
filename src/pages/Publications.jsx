@@ -11,7 +11,7 @@ import {
 import './Publications.css'
 
 const statistics = [
-  { value: 35, label: 'Research Articles', Icon: FileText },
+  { value: 36, label: 'Research Articles', Icon: FileText },
   { value: 41, label: 'Technical Papers', Icon: Settings },
   { value: 81, label: 'Extension Papers', Icon: Sprout },
   { value: 4, label: 'Books and Book Chapters', Icon: BookOpen },
@@ -143,7 +143,7 @@ function Publications() {
                       <>
                         <h4>Research Articles</h4>
                         <p className="document-publication-description">
-                          View the complete collection of 35 research articles,
+                          View the complete collection of 36 research articles,
                           including authors, paper titles, journal names,
                           publication years, and page details.
                         </p>
@@ -187,7 +187,7 @@ function Publications() {
                   <div className="publication-card-actions">
                     <span className="publication-type">
                       {publication.type === 'Research Article'
-                        ? 'Research Articles · 35'
+                        ? 'Research Articles · 36'
                         : publication.type === 'Technical Paper'
                           ? 'Technical Papers · 41'
                           : publication.type === 'Extension Paper'

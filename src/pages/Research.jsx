@@ -40,7 +40,7 @@ const contributions = [
     label: 'Receipts from Product Testing Fee (Rs.)',
     Icon: ClipboardList,
   },
-  { value: '11', label: 'Research Projects', Icon: FileText },
+  { value: '11', label: 'Research Program', Icon: FileText },
   { value: '3', label: 'Laboratory Development', Icon: Microscope },
 ]
 
